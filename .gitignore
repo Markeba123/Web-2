@@ -31,3 +31,12 @@ build/
 
 ### VS Code ###
 .vscode/
+
+### Banco H2 local ###
+*.db
+*.mv.db
+*.trace.db
+
+### Front-end ###
+src/main/frontend/node_modules/
+src/main/frontend/dist/

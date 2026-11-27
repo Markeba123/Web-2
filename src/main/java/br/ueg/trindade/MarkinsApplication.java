@@ -1,0 +1,13 @@
+package br.ueg.trindade;
+
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+
+@SpringBootApplication
+public class MarkinsApplication {
+
+	public static void main(String[] args) {
+		SpringApplication.run(MarkinsApplication.class, args);
+	}
+
+}
